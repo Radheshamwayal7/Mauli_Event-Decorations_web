@@ -10,3 +10,4 @@
 - Confirm prices and booking terms before adding them; no fixed prices are claimed on this site.
 - Test WhatsApp, phone and Instagram links on mobile.
 - For hosting, upload the complete contents of this folder to Netlify, GitHub Pages, or the client's hosting provider.
+Website deployment configured using GitHub Pages.
