@@ -19,3 +19,497 @@
 .feature-band{grid-template-columns:1fr;padding:55px 22px;gap:34px}.feature-image{height:330px;justify-self:center}.image-tag{left:-5px;bottom:12px;font-size:11px}.feature-copy>p{font-size:12px}.marathi-line{font-size:17px}.gallery-grid{grid-template-columns:repeat(2,1fr);grid-auto-rows:155px;gap:9px}.gallery-item:nth-child(1),.gallery-item:nth-child(6){grid-row:span 2}.gallery-item:nth-child(4){grid-column:span 2}.gallery-item span{font-size:12px;left:10px;bottom:10px}.booking-band{padding:37px 23px;display:block}.booking-band h2{font-size:32px}.booking-band p{font-size:12px;margin-bottom:20px}.booking-decoration{right:3%;top:5px;font-size:100px}.process-section{padding-top:70px;padding-bottom:75px}.process-grid{grid-template-columns:1fr;gap:22px}.process-grid article{padding-top:17px}.process-grid h3{margin:9px 0 4px}.contact-section{padding:60px 22px;grid-template-columns:1fr;gap:30px}.booking-form{padding:24px 20px}.site-footer{padding-bottom:100px}.mobile-actions{display:flex;position:fixed;bottom:0;left:0;right:0;z-index:25;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:#fffaf5f2;backdrop-filter:blur(12px);border-top:1px solid var(--line);gap:10px}.mobile-actions a{flex:1;text-align:center;padding:11px;text-decoration:none;font-size:12px;font-weight:700;border-radius:3px}.mobile-actions a:first-child{background:#f4e8ef;color:var(--plum)}.mobile-actions a:last-child{background:#187e4b;color:white}.photo-viewer{padding:45px 35px 18px}.viewer-arrow{width:32px;height:38px}.viewer-close{width:35px;height:35px}}
 @media(max-width:390px){.service-grid{grid-template-columns:1fr}.service-card{min-height:0}.hero-visual{min-height:300px}.hero-image-main{height:270px}.hero-image-small{height:130px}.hero-actions{align-items:stretch;flex-direction:column}.hero-actions .button{width:100%}.gallery-grid{grid-auto-rows:130px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation:none!important;transition:none!important}}
+
+/* =====================================
+   RESPONSIVE IMPROVEMENTS
+   Mauli Events & Decorations
+===================================== */
+
+/* Global responsive fixes */
+html {
+  width: 100%;
+  overflow-x: clip;
+}
+
+body {
+  width: 100%;
+  min-width: 320px;
+  overflow-x: clip;
+}
+
+img {
+  max-width: 100%;
+}
+
+button,
+input,
+select,
+a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+section {
+  scroll-margin-top: 90px;
+}
+
+/* Tablet: 761px to 1100px */
+@media (min-width: 761px) and (max-width: 1100px) {
+
+  .site-header {
+    padding: 0 24px;
+    gap: 14px;
+  }
+
+  .brand {
+    min-width: auto;
+  }
+
+  .site-header nav {
+    gap: 16px;
+  }
+
+  .hero {
+    padding: 65px 35px;
+    gap: 35px;
+  }
+
+  .hero-visual {
+    min-height: 370px;
+  }
+
+  .hero-image-main {
+    height: 340px;
+  }
+
+  .hero-image-small {
+    height: 165px;
+  }
+
+  .hero-stamp {
+    width: 70px;
+    height: 70px;
+  }
+
+  .floating-note {
+    right: 0;
+  }
+
+  .service-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .gallery-grid {
+    grid-template-columns: repeat(3, 1fr);
+    grid-auto-rows: 180px;
+  }
+
+  .feature-band {
+    gap: 35px;
+    padding: 65px 35px;
+  }
+
+  .contact-section {
+    gap: 35px;
+    padding: 65px 35px;
+  }
+}
+
+/* Mobile: up to 760px */
+@media (max-width: 760px) {
+
+  section {
+    scroll-margin-top: 75px;
+  }
+
+  .site-header {
+    height: 70px;
+    padding: 0 16px;
+  }
+
+  .brand {
+    gap: 8px;
+  }
+
+  .brand img {
+    width: 42px;
+    height: 42px;
+  }
+
+  .brand strong {
+    font-size: 22px;
+  }
+
+  .brand small {
+    font-size: 7px;
+    letter-spacing: 0.1em;
+  }
+
+  .menu-toggle {
+    flex-shrink: 0;
+    width: 42px;
+    height: 42px;
+  }
+
+  .site-header nav {
+    top: 70px;
+    max-height: calc(100dvh - 70px);
+    overflow-y: auto;
+  }
+
+  /* Hero */
+  .hero {
+    padding: 35px 18px 45px;
+    gap: 20px;
+  }
+
+  .hero-visual {
+    min-height: 320px;
+    max-width: 430px;
+  }
+
+  .hero-image-main {
+    width: 78%;
+    height: 285px;
+    right: 6%;
+  }
+
+  .hero-image-small {
+    width: 42%;
+    height: 145px;
+  }
+
+  .floating-note {
+    right: 0;
+    bottom: 20px;
+    padding: 9px 11px;
+  }
+
+  .hero-stamp {
+    width: 65px;
+    height: 65px;
+    font-size: 7px;
+  }
+
+  .hero h1 {
+    font-size: clamp(40px, 9vw, 58px);
+  }
+
+  .hero-copy > p {
+    font-size: 14px;
+  }
+
+  .hero-actions {
+    gap: 10px;
+  }
+
+  .hero-actions .button {
+    flex: 1 1 auto;
+  }
+
+  .hero-points {
+    gap: 9px 13px;
+  }
+
+  /* Trust strip */
+  .trust-strip {
+    padding: 17px 15px;
+    gap: 10px;
+    line-height: 1.5;
+  }
+
+  /* Sections */
+  .section {
+    padding: 65px 18px;
+  }
+
+  .section-heading {
+    margin-bottom: 28px;
+  }
+
+  .section-heading h2,
+  .feature-copy h2,
+  .contact-copy h2 {
+    font-size: clamp(32px, 8vw, 40px);
+  }
+
+  /* Services */
+  .service-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+
+  .service-card {
+    min-width: 0;
+    padding: 19px 14px;
+    min-height: 235px;
+  }
+
+  .service-card h3 {
+    font-size: 15px;
+  }
+
+  .service-card p {
+    font-size: 11px;
+  }
+
+  /* About */
+  .feature-band {
+    padding: 48px 18px;
+    gap: 30px;
+  }
+
+  .feature-image {
+    height: 310px;
+  }
+
+  .image-tag {
+    left: 8px;
+  }
+
+  /* Gallery */
+  .gallery-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-auto-rows: 160px;
+    gap: 9px;
+  }
+
+  .gallery-item {
+    min-width: 0;
+  }
+
+  .gallery-item:nth-child(1),
+  .gallery-item:nth-child(6) {
+    grid-row: span 2;
+  }
+
+  .gallery-item:nth-child(4) {
+    grid-column: span 2;
+  }
+
+  .gallery-item span {
+    font-size: 11px;
+    left: 9px;
+    right: 7px;
+    bottom: 9px;
+  }
+
+  /* Booking banner */
+  .booking-band {
+    padding: 35px 20px;
+  }
+
+  .booking-band h2 {
+    font-size: 30px;
+  }
+
+  .booking-band .button {
+    display: inline-flex;
+    margin-top: 18px;
+  }
+
+  /* Process */
+  .process-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  /* Contact */
+  .contact-section {
+    padding: 55px 18px;
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .booking-form {
+    width: 100%;
+    min-width: 0;
+    padding: 23px 18px;
+  }
+
+  .booking-form input,
+  .booking-form select {
+    min-height: 46px;
+    font-size: 16px;
+  }
+
+  .form-submit {
+    min-height: 48px;
+  }
+
+  /* Footer */
+  .site-footer {
+    padding: 35px 18px 105px;
+  }
+
+  .site-footer > div {
+    flex-wrap: wrap;
+    gap: 15px 22px;
+  }
+
+  /* Fixed mobile buttons */
+  .mobile-actions {
+    padding: 9px 12px calc(9px + env(safe-area-inset-bottom));
+  }
+
+  .mobile-actions a {
+    min-height: 43px;
+    display: grid;
+    place-items: center;
+  }
+
+  /* Gallery popup */
+  .photo-viewer {
+    width: 96vw;
+    max-width: 96vw;
+    max-height: 90dvh;
+    padding: 45px 32px 18px;
+  }
+
+  .photo-viewer img {
+    max-height: 70dvh;
+  }
+}
+
+/* Small mobile phones */
+@media (max-width: 480px) {
+
+  .announcement {
+    font-size: 8px;
+    padding: 8px 5px;
+  }
+
+  .hero {
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+
+  .hero-visual {
+    min-height: 285px;
+  }
+
+  .hero-image-main {
+    height: 255px;
+  }
+
+  .hero-image-small {
+    height: 125px;
+  }
+
+  .floating-note {
+    max-width: 165px;
+  }
+
+  .floating-note strong {
+    font-size: 11px;
+  }
+
+  .floating-note small {
+    font-size: 9px;
+  }
+
+  .hero h1 {
+    font-size: 42px;
+  }
+
+  .hero-actions {
+    flex-direction: column;
+  }
+
+  .hero-actions .button {
+    width: 100%;
+  }
+
+  .service-card {
+    padding: 16px 12px;
+  }
+
+  .service-card h3 {
+    font-size: 14px;
+  }
+
+  .gallery-grid {
+    grid-auto-rows: 135px;
+  }
+
+  .feature-image {
+    height: 260px;
+  }
+
+  .booking-form h3 {
+    font-size: 23px;
+  }
+
+  .contact-detail a,
+  .contact-detail strong {
+    overflow-wrap: anywhere;
+  }
+}
+
+/* Extra small phones */
+@media (max-width: 360px) {
+
+  .brand strong {
+    font-size: 20px;
+  }
+
+  .brand small {
+    font-size: 6px;
+  }
+
+  .hero h1 {
+    font-size: 37px;
+  }
+
+  .hero-visual {
+    min-height: 255px;
+  }
+
+  .hero-image-main {
+    height: 225px;
+  }
+
+  .hero-image-small {
+    height: 110px;
+  }
+
+  .service-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .service-card {
+    min-height: auto;
+    padding: 20px;
+  }
+
+  .gallery-grid {
+    grid-auto-rows: 125px;
+  }
+
+  .mobile-actions a {
+    font-size: 11px;
+  }
+}
+
+/* Landscape phones */
+@media (max-height: 500px) and (max-width: 900px) {
+
+  .site-header nav {
+    max-height: 75vh;
+    overflow-y: auto;
+  }
+
+  .photo-viewer img {
+    max-height: 60vh;
+  }
+}
+
+/* Reduced motion accessibility */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation: none !important;
+    transition: none !important;
+  }
+}
