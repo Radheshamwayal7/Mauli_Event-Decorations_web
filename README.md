@@ -2,12 +2,13 @@
 
 <p align="center">
   <strong>Making Moments Beautiful</strong><br>
-  A responsive website for event decoration services, creative setups and celebration enquiries.
+  A responsive website showcasing creative event decorations and celebration services.
 </p>
 
 <p align="center">
-  <a href="https://radheshamwayal7.github.io/Mauli_Event-Decorations_web/"><strong>🌐 Live Website</strong></a> •
-  <a href="https://github.com/Radheshamwayal7/Mauli_Event-Decorations_web"><strong>💻 GitHub Repository</strong></a>
+  <a href="https://radheshamwayal7.github.io/Mauli_Event-Decorations_web/">
+    <img src="https://img.shields.io/badge/🌐_VISIT_LIVE_WEBSITE-078B9A?style=for-the-badge&logoColor=white" alt="Visit Live Website">
+  </a>
 </p>
 
 ---
@@ -17,10 +18,6 @@
 **Mauli Events & Decorations** is a website created to showcase event decoration services and help customers explore decoration ideas for their special occasions.
 
 The website presents different services, displays completed decoration work through an interactive photo gallery, and makes it easy for visitors to contact the business or send booking enquiries through WhatsApp.
-
-## Live Website
-
-🔗 **[Visit Mauli Events & Decorations](https://radheshamwayal7.github.io/Mauli_Event-Decorations_web/)**
 
 ## Features
 
